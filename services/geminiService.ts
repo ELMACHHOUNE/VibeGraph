@@ -34,12 +34,10 @@ export const generateArchitecture = async (
   currentMermaid: string
 ): Promise<GenAIResponse> => {
   try {
-    const modelId = "gemini-2.5-flash-latest"; // Using Gemini 2.5 Flash as requested
+    // Use the latest valid model for complex reasoning and multimodal tasks
+    const modelId = "gemini-3-flash-preview"; 
 
     const parts: any[] = [];
-
-    // System instruction context injected into the prompt for statelessness in this simple service wrapper,
-    // or we could use the systemInstruction config. Let's use systemInstruction config.
     
     // Add Image if present
     if (imageBase64) {

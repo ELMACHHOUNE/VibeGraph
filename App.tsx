@@ -67,10 +67,11 @@ const App: React.FC = () => {
         }));
 
     } catch (error) {
+        console.error(error);
         const errorMsg: Message = {
             id: (Date.now() + 1).toString(),
             sender: Sender.AI,
-            text: "Sorry, I encountered an error processing your request. Please check your API Key or try again.",
+            text: "Sorry, I encountered an error processing your request. Please check your network connection and API configuration (Check console for details).",
             timestamp: Date.now()
         };
         setState(prev => ({
@@ -100,7 +101,7 @@ const App: React.FC = () => {
         <h1 className="text-xl font-bold bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text text-transparent">
           VibeGraph
         </h1>
-        <span className="ml-4 text-xs text-slate-500 border border-slate-800 px-2 py-0.5 rounded-full">Gemini 2.5 Flash</span>
+        <span className="ml-4 text-xs text-slate-500 border border-slate-800 px-2 py-0.5 rounded-full">Gemini 3 Flash</span>
       </header>
 
       {/* Main Content Split */}
