@@ -1,0 +1,5 @@
+{
+  "name": "VibeGraph",
+  "description": "A minimalist, React-based system architecture design tool powered by Gemini 2.5 Flash. Sketch ideas, chat to refine diagrams, and auto-generate Mermaid charts and boilerplate code.",
+  "requestFramePermissions": []
+}
